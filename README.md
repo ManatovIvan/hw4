@@ -5,7 +5,7 @@
 ## Запуск
 
 ```bash
-python main.py
+python hw4.py
 ```
 
 ## Что делает
